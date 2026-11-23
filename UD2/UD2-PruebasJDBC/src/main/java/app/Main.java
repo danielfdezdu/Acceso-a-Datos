@@ -6,6 +6,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.util.List;
 import java.util.Scanner;
 
 import capaNegocio.Bd;
@@ -108,7 +109,33 @@ public class Main {
 		
 		// Ejercicio 13
 		
-		Bd.getTablasYVistas().forEach(System.out::println);
+//		Bd.getTablasYVistas().forEach(System.out::println);
+		
+		// Ejercicio 14
+		
+//		Bd.getProcedimientos().forEach(System.out::println);
+		
+		// Ejercicio 15
+		
+//		Bd.getInfoTablas("Customers").forEach(System.out::println);
+		
+		// Ejercicio 16
+		
+//		Bd.getPK("OrderDetails").forEach(System.out::println);
+		
+		// Ejercicio 17
+		
+//		List<String> res = Bd.getFK("Shippers");
+//		if (res != null) {
+//			res.forEach(System.out::println);
+//		}
+		
+		// Ejercicio 18
+		
+//		Bd.getInfoConsulta("""
+//				select *
+//				from customers
+//		""").forEach(System.out::println);
 	
 	}
 
