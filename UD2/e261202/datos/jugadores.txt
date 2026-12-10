@@ -1,0 +1,21 @@
+DNI;NOMBRE;APELLIDOS;ENSEÑANZA;CURSO
+12345678A;Laura;Pérez García;ESO;4
+23456789B;Carlos;López Díaz;ESO;3
+34567890C;Marta;Gómez Varela;ESO;2
+45678901D;Diego;Fernández Castro;ESO;4
+56789012E;Ana;Rodríguez López;ESO;1
+67890123F;Pablo;Martínez Soto;FPB;1
+78901234G;Lucía;Vázquez Fernández;FPB;2
+89012345H;Hugo;Díaz Castro;FPB;1
+90123456J;Sara;López Varela;FPB;2
+01234567K;Adrián;García Pérez;GM;1
+11234567L;Noa;Fernández López;GM;2
+21234567M;Iago;Castro Rodríguez;GM;1
+31234567N;Elena;Souto Martínez;GM;2
+41234567P;Mateo;Pérez Vázquez;GM;1
+51234567Q;Claudia;Díaz Gómez;GS;1
+61234567R;Diego;Varela López;GS;2
+71234567S;Nerea;Sánchez Castro;GS;1
+81234567T;Martín;Gómez Fernández;GS;2
+91234567V;Irene;López Martínez;GS;1
+02234567W;Samuel;Rodríguez Pérez;GS;2

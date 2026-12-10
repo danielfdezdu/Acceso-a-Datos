@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<partidas torneo="I Torneo Interenseñanzas de Ajedrez">
+  <partida id="1" ronda="1" mesa="1">
+    <blancas>12345678A</blancas>
+    <negras>02234567W</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="2" ronda="1" mesa="2">
+    <blancas>23456789B</blancas>
+    <negras>91234567V</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="3" ronda="1" mesa="3">
+    <blancas>34567890C</blancas>
+    <negras>81234567T</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="4" ronda="1" mesa="4">
+    <blancas>45678901D</blancas>
+    <negras>71234567S</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="5" ronda="1" mesa="5">
+    <blancas>56789012E</blancas>
+    <negras>61234567R</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="6" ronda="1" mesa="6">
+    <blancas>67890123F</blancas>
+    <negras>51234567Q</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="7" ronda="1" mesa="7">
+    <blancas>78901234G</blancas>
+    <negras>41234567P</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="8" ronda="1" mesa="8">
+    <blancas>89012345H</blancas>
+    <negras>31234567N</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="9" ronda="1" mesa="9">
+    <blancas>90123456J</blancas>
+    <negras>21234567M</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="10" ronda="1" mesa="10">
+    <blancas>01234567K</blancas>
+    <negras>11234567L</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="11" ronda="2" mesa="1">
+    <blancas>12345678A</blancas>
+    <negras>91234567V</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="12" ronda="2" mesa="2">
+    <blancas>02234567W</blancas>
+    <negras>81234567T</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="13" ronda="2" mesa="3">
+    <blancas>23456789B</blancas>
+    <negras>71234567S</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="14" ronda="2" mesa="4">
+    <blancas>34567890C</blancas>
+    <negras>61234567R</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="15" ronda="2" mesa="5">
+    <blancas>45678901D</blancas>
+    <negras>51234567Q</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="16" ronda="2" mesa="6">
+    <blancas>56789012E</blancas>
+    <negras>41234567P</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="17" ronda="2" mesa="7">
+    <blancas>67890123F</blancas>
+    <negras>31234567N</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="18" ronda="2" mesa="8">
+    <blancas>78901234G</blancas>
+    <negras>21234567M</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="19" ronda="2" mesa="9">
+    <blancas>89012345H</blancas>
+    <negras>11234567L</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="20" ronda="2" mesa="10">
+    <blancas>90123456J</blancas>
+    <negras>01234567K</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="21" ronda="3" mesa="1">
+    <blancas>12345678A</blancas>
+    <negras>81234567T</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="22" ronda="3" mesa="2">
+    <blancas>91234567V</blancas>
+    <negras>71234567S</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="23" ronda="3" mesa="3">
+    <blancas>02234567W</blancas>
+    <negras>61234567R</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="24" ronda="3" mesa="4">
+    <blancas>23456789B</blancas>
+    <negras>51234567Q</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="25" ronda="3" mesa="5">
+    <blancas>34567890C</blancas>
+    <negras>41234567P</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="26" ronda="3" mesa="6">
+    <blancas>45678901D</blancas>
+    <negras>31234567N</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="27" ronda="3" mesa="7">
+    <blancas>56789012E</blancas>
+    <negras>21234567M</negras>
+    <resultado>1-0</resultado>
+  </partida>
+  <partida id="28" ronda="3" mesa="8">
+    <blancas>67890123F</blancas>
+    <negras>11234567L</negras>
+    <resultado>0-1</resultado>
+  </partida>
+  <partida id="29" ronda="3" mesa="9">
+    <blancas>78901234G</blancas>
+    <negras>01234567K</negras>
+    <resultado>1/2-1/2</resultado>
+  </partida>
+  <partida id="30" ronda="3" mesa="10">
+    <blancas>89012345H</blancas>
+    <negras>90123456J</negras>
+    <resultado>1-0</resultado>
+  </partida>
+</partidas>
