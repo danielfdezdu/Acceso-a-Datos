@@ -250,7 +250,7 @@ public class Paciente {
 	
 	private static void borrarTratamientos(int idPaciente) throws SQLException {
 		try (PreparedStatement pstmt = BD.con.prepareStatement("""
-				DELETE
+				DELETE t
 				FROM tratamento t INNER JOIN ingreso i on t.tra_idIngreso = i.ing_id
 				WHERE i.ing_nhDoente = ?
 			""")) {
