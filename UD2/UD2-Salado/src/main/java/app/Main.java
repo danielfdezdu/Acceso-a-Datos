@@ -1,8 +1,8 @@
-package main;
+package app;
 
 import java.util.Scanner;
 
-import pojos.Usuario;
+import lib.Usuario;
 
 public class Main {
 
