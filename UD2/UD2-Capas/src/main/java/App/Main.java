@@ -6,11 +6,15 @@ public class Main {
 
 	public static void main(String[] args) {
 		Customer cliente = new Customer();
-		cliente.setCustomerId("DANI");
-		cliente.setCompanyName("DANI S.L.");
-		cliente.setContactName("Dani Tonto");
+//		cliente.setCustomerId("CELLZ");
+//		cliente.setCompanyName("IES Muralla Romana");
+//		cliente.setContactName("Daniel Fernández Durán");
 		
-		cliente.grabar();
+//		cliente.grabar();
+		
+		cliente.setCustomerId("ALFKI");
+		cliente.leer();
+		System.out.println(cliente);
 	}
 
 }
