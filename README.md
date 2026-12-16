@@ -14,7 +14,7 @@ Repositorio que recopila las prácticas, proyectos y ejercicios realizados en el
 ## 🛠️ Tecnologías y Herramientas
 
 * **Lenguajes:** Java
-* **Bases de Datos:** 
+* **Bases de Datos:** SQL, SQLite
 * **Formatos de Datos:** XML, JSON, JAXB, SAX
 * **Entorno de Desarrollo (IDE):** Eclipse
 
