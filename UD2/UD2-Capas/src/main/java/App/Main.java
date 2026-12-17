@@ -1,6 +1,7 @@
 package App;
 
 import pojos.Customer;
+import pojos.Customers;
 
 public class Main {
 
@@ -15,6 +16,10 @@ public class Main {
 		cliente.setCustomerId("ALFKI");
 		cliente.leer();
 		System.out.println(cliente);
+		
+		Customers clientes = new Customers();
+		clientes.leer();
+		clientes.forEach(System.out::println);
 	}
 
 }
