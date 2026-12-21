@@ -1,27 +1,24 @@
-
 ![Logo](https://user77102.na.imgto.link/public/20261219/0b6fbee6012508afa331c75e-68776.avif)
 
+## 📑 Repository Description
 
-## 📑 Descripción del Repositorio
+Repository compiling the lab exercises, projects, and assignments completed in the Data Access module during the 2026/2027 academic year.
 
-Repositorio que recopila las prácticas, proyectos y ejercicios realizados en el módulo de Acceso a Datos durante el curso académico 2026/2027.
+## 🏫 Course Information
+- **Vocational Training Program:** Higher Technician in Multi-platform Application Development (DAM)
+- **Year:** 2nd Year
+- **Educational Institution:** IES Muralla Romana
 
-## 🏫 Información del Curso
-* **Ciclo Formativo:** Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)
-* **Curso:** 2º Curso
-* **Centro Educativo:** IES Muralla Romana
+## 🛠️ Technologies and Tools
 
-## 🛠️ Tecnologías y Herramientas
+- **Languages:** Java
+- **Databases:** SQL, SQLite
+- **Data Formats:** XML, JSON, JAXB, SAX
+- **Integrated Development Environment (IDE):** Eclipse
 
-* **Lenguajes:** Java
-* **Bases de Datos:** SQL, SQLite
-* **Formatos de Datos:** XML, JSON, JAXB, SAX
-* **Entorno de Desarrollo (IDE):** Eclipse
-
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
 Daniel Fernández Durán
 
-GitHub: https://github.com/danielfdezdu
-
-LinkedIn: https://www.linkedin.com/in/danielfdezdu/
+- GitHub: [danielfdezdu](https://github.com/danielfdezdu)
+- LinkedIn: [danielfdezdu](https://www.linkedin.com/in/danielfdezdu/)
